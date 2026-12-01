@@ -19,6 +19,7 @@ permissions:
 jobs:
   build-publish:
     name: Build and publish Azurerator
+    if: inputs.environment != 'prod' || github.ref == 'refs/heads/main'
     uses: ./.github/workflows/.build-publish-docker.yaml
     with:
       image_name: ${{ github.repository }}
