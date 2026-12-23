@@ -35,7 +35,7 @@ dependencies {
     implementation 'com.azure:azure-identity:1.7.0'
     implementation('com.azure:azure-storage-blob:12.26.0')
 
-    implementation 'org.apache.commons:commons-lang3:3.12.0'
+    implementation 'org.apache.commons:commons-lang3:3.18.0'
 
 
     //implementation 'no.fintlabs:flais-operator-starter:0-SNAPSHOT'
